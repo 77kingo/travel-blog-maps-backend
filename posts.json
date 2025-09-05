@@ -1,0 +1,65 @@
+[
+  {
+    "id": "nyc1",
+    "title": "Sunset at Brooklyn Bridge Park",
+    "description": "Amazing view of Manhattan at golden hour. Great spot for photos.",
+    "location": "Brooklyn Bridge Park, NYC",
+    "contact": "photographer@example.com",
+    "author": "Maya",
+    "image": null,
+    "lat": 40.703277,
+    "lng": -73.996139,
+    "tags": [
+      "sunset",
+      "photography"
+    ],
+    "createdAt": "2025-08-20T17:30:00.000Z"
+  },
+  {
+    "id": "paris1",
+    "title": "Hidden Cafe near Le Marais",
+    "description": "Small cafe with the best croissants. Cozy interior and friendly staff.",
+    "location": "Le Marais, Paris",
+    "contact": "owner@example.com",
+    "author": "Pierre",
+    "image": null,
+    "lat": 48.857489,
+    "lng": 2.358271,
+    "tags": [
+      "food",
+      "cafe"
+    ],
+    "createdAt": "2025-08-25T09:15:00.000Z"
+  },
+  {
+    "id": "kath1",
+    "title": "Morning at Swayambhu Stupa",
+    "description": "Peaceful early morning hike with panoramic city views.",
+    "location": "Swayambhunath, Kathmandu",
+    "contact": "guide@example.com",
+    "author": "Saurav",
+    "image": null,
+    "lat": 27.7149,
+    "lng": 85.29,
+    "tags": [
+      "hike",
+      "temple"
+    ],
+    "createdAt": "2025-08-28T06:45:00.000Z"
+  },
+  {
+    "id": "mf2lesd7v2c9jk",
+    "title": "god ",
+    "description": "awsome ",
+    "location": "ktm",
+    "contact": "",
+    "author": "Anonymous",
+    "image": "/uploads/1756820239377-Screenshot 2023-07-17 111254.png",
+    "lat": null,
+    "lng": null,
+    "tags": [
+      "godess"
+    ],
+    "createdAt": "2025-09-02T13:37:19.387Z"
+  }
+]
